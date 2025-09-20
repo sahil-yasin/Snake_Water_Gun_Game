@@ -1,3 +1,4 @@
+#Author: Sahil
 # Going to build my snake water gun game
 # User VS Computer 
 # if user select snake > water, water>gun , gun>snake 
